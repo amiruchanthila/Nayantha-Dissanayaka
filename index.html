@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="si" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nayantha Dissanayake | A/L Chemistry Online</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for Sinhala & English -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@300;400;500;600;700;800&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sinhala: ['"Noto Sans Sinhala"', 'sans-serif'],
+                        english: ['"Poppins"', 'sans-serif'],
+                    },
+                    colors: {
+                        chemDark: '#0b132b',
+                        chemCard: '#1c2541',
+                        chemAccent: '#00f5d4',
+                        chemBlue: '#3a86ff',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Sans Sinhala', sans-serif;
+            background-color: #0b132b;
+            color: #f8fafc;
+        }
+        .en-font {
+            font-family: 'Poppins', sans-serif;
+        }
+        .glass-card {
+            background: rgba(28, 37, 65, 0.75);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .chem-gradient-text {
+            background: linear-gradient(90deg, #00f5d4, #3a86ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        /* Floating Hexagon Background Pattern */
+        .bg-pattern {
+            background-image: radial-gradient(rgba(0, 245, 212, 0.12) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+    </style>
+</head>
+<body class="bg-pattern antialiased selection:bg-chemAccent selection:text-chemDark">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass-card border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <div class="w-9 h-9 rounded-lg bg-gradient-to-tr from-chemAccent to-chemBlue flex items-center justify-center text-chemDark font-bold text-xl">
+                        <i class="fa-solid fa-flask"></i>
+                    </div>
+                    <div>
+                        <span class="en-font font-bold text-lg tracking-wide text-white block leading-none">NAYANTHA</span>
+                        <span class="en-font text-xs text-chemAccent font-semibold tracking-widest">CHEMISTRY</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                    <a href="#home" class="text-slate-300 hover:text-chemAccent transition">මුල් පිටුව</a>
+                    <a href="#features" class="text-slate-300 hover:text-chemAccent transition">පන්තියේ විශේෂතා</a>
+                    <a href="#timetable" class="text-slate-300 hover:text-chemAccent transition">කාලසටහන</a>
+                    <a href="#resources" class="text-slate-300 hover:text-chemAccent transition">Free Tutes</a>
+                    <a href="#register" class="bg-chemAccent text-chemDark font-bold px-5 py-2 rounded-full hover:bg-opacity-90 transition shadow-lg shadow-chemAccent/20">
+                        ලියාපදිංචි වන්න
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-slate-300 hover:text-white focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-chemCard border-b border-slate-700 px-4 pt-2 pb-4 space-y-2">
+            <a href="#home" class="block py-2 text-slate-200 hover:text-chemAccent">මුල් පිටුව</a>
+            <a href="#features" class="block py-2 text-slate-200 hover:text-chemAccent">පන්තියේ විශේෂතා</a>
+            <a href="#timetable" class="block py-2 text-slate-200 hover:text-chemAccent">කාලසටහන</a>
+            <a href="#resources" class="block py-2 text-slate-200 hover:text-chemAccent">Free Tutes</a>
+            <a href="#register" class="block py-2 text-center bg-chemAccent text-chemDark font-bold rounded-lg mt-2">ලියාපදිංචි වන්න</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-28 pb-16 md:pt-36 md:pb-24 px-4">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <!-- Left Content -->
+            <div class="space-y-6 text-center lg:text-left">
+                <div class="inline-flex items-center space-x-2 bg-slate-800/80 border border-chemAccent/30 px-4 py-1.5 rounded-full text-xs md:text-sm text-chemAccent font-medium">
+                    <span class="w-2 h-2 rounded-full bg-chemAccent animate-ping"></span>
+                    <span>දිවයිනටම Online • සිංහල මාධ්‍ය (A/L Chemistry)</span>
+                </div>
+                
+                <h1 class="text-3xl sm:text-5xl font-extrabold leading-tight">
+                    රසායන විද්‍යාව කටපාඩම් නොකර, <span class="chem-gradient-text">තර්කානුකූලව A සාමාර්ථයක්</span> කරා...
+                </h1>
+                
+                <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                    <strong class="text-white en-font">Nayantha Dissanayake</strong> මෙහෙයවන උසස් පෙළ රසායන විද්‍යා පන්තිය. නිවසේ සිටම සුපැහැදිලි Live පන්ති, Tutes සහ විභාග ඉලක්කගත ප්‍රශ්න පත්‍ර සාකච්ඡා සමඟ සම්බන්ධ වන්න.
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                    <a href="#register" class="w-full sm:w-auto px-8 py-3.5 bg-gradient-to-r from-chemAccent to-chemBlue text-chemDark font-bold rounded-xl shadow-lg shadow-chemAccent/25 hover:scale-105 transition flex items-center justify-center gap-2">
+                        <span>පන්තියට සම්බන්ධ වන්න</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#timetable" class="w-full sm:w-auto px-8 py-3.5 glass-card text-white font-semibold rounded-xl hover:border-chemAccent transition flex items-center justify-center gap-2">
+                        <i class="fa-regular fa-calendar-days text-chemAccent"></i>
+                        <span>කාලසටහන බලන්න</span>
+                    </a>
+                </div>
+
+                <!-- Quick Highlights -->
+                <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-800/80">
+                    <div>
+                        <p class="en-font text-2xl font-bold text-chemAccent">100%</p>
+                        <p class="text-xs text-slate-400">Online Live + Rec</p>
+                    </div>
+                    <div>
+                        <p class="en-font text-2xl font-bold text-chemAccent">PDF / Courier</p>
+                        <p class="text-xs text-slate-400">නිබන්ධන නිවසටම</p>
+                    </div>
+                    <div>
+                        <p class="en-font text-2xl font-bold text-chemAccent">24/7</p>
+                        <p class="text-xs text-slate-400">ප්‍රශ්න ඇසීමේ පහසුව</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Content (Teacher Card / Visual) -->
+            <div class="relative mx-auto w-full max-w-md">
+                <div class="absolute -inset-1 bg-gradient-to-r from-chemAccent to-chemBlue rounded-3xl blur opacity-30"></div>
+                <div class="relative glass-card rounded-3xl p-6 sm:p-8 text-center border border-slate-700">
+                    <!-- Placeholder for Teacher Photo -->
+                    <div class="w-40 h-40 mx-auto rounded-full bg-gradient-to-b from-slate-700 to-slate-900 border-4 border-chemAccent flex items-center justify-center overflow-hidden mb-5 shadow-xl">
+                        <!-- පසුව සර්ගේ ෆොටෝ එකක් දාන්න ඕන නම් පහත <img> ටැග් එක පාවිච්චි කරන්න -->
+                        <!-- <img src="sir-photo.jpg" alt="Nayantha Dissanayake" class="w-full h-full object-cover"> -->
+                        <i class="fa-solid fa-user-tie text-6xl text-slate-400"></i>
+                    </div>
+                    
+                    <h2 class="en-font text-2xl font-bold text-white">Nayantha Dissanayake</h2>
+                    <p class="text-chemAccent font-medium text-sm mt-1">A/L Chemistry Lecturer (Sinhala Medium)</p>
+                    
+                    <div class="mt-6 space-y-3 text-left text-sm text-slate-300 bg-chemDark/60 p-4 rounded-2xl">
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-atom text-chemAccent"></i>
+                            <span>සංකීර්ණ විෂය කරුණු ඉතා සරලව පැහැදිලි කිරීම</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-vial text-chemAccent"></i>
+                            <span>විෂය නිර්දේශයට අදාළ සියලුම පරීක්ෂණ (Practicals) ආවරණය</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-file-signature text-chemAccent"></i>
+                            <span>සතිපතා MCQ සහ Structured ප්‍රශ්න පත්‍ර</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Online Class Features -->
+    <section id="features" class="py-16 px-4 bg-chemDark/50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="text-2xl sm:text-3xl font-bold">අපේ Online පන්තියේ සුවිශේෂීත්වය</h2>
+                <p class="text-slate-400 text-sm sm:text-base mt-2">නිවසේ සිටම භෞතික පන්තියකට වඩා ඉහළ ගුණාත්මක අධ්‍යාපනයක් ලබාදීමට අපි සූදානම්.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Feature 1 -->
+                <div class="glass-card p-6 rounded-2xl hover:border-chemAccent/50 transition">
+                    <div class="w-12 h-12 rounded-xl bg-chemAccent/10 text-chemAccent flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-video"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Live Zoom & Recording</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        සජීවී පන්තියට සම්බන්ධ වීමට නොහැකි වුවහොත් හෝ නැවත පාඩම බැලීමට අවශ්‍ය නම් පැහැදිලි Video Recordings ලබා දෙනු ලැබේ.
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="glass-card p-6 rounded-2xl hover:border-chemAccent/50 transition">
+                    <div class="w-12 h-12 rounded-xl bg-chemBlue/10 text-chemBlue flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">ක්‍රමවත් නිබන්ධන (Tutes)</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        සෑම පාඩමකටම අදාළ Theory Tutes, Short Notes සහ ප්‍රශ්න පත්‍ර PDF ලෙස හෝ Courier මගින් නිවසටම ගෙන්වා ගත හැක.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="glass-card p-6 rounded-2xl hover:border-chemAccent/50 transition">
+                    <div class="w-12 h-12 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">සෘජු ගුරු-සිසු සම්බන්ධතාවය</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        පාඩම් කිරීමේදී ඇතිවන ඕනෑම ගැටලුවක් WhatsApp / Telegram හරහා සර්ගෙන් කෙලින්ම අසා නිරාකරණය කරගැනීමේ හැකියාව.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Class Timetable Section -->
+    <section id="timetable" class="py-16 px-4">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-10">
+                <h2 class="text-2xl sm:text-3xl font-bold">2026 / 2027 පන්ති කාලසටහන</h2>
+                <p class="text-slate-400 text-sm mt-2">ඔබට අදාළ ශ්‍රේණිය තෝරා පන්ති පැවැත්වෙන වේලාවන් පරීක්ෂා කරන්න.</p>
+            </div>
+
+            <!-- Tabs -->
+            <div class="flex flex-wrap justify-center gap-3 mb-8">
+                <button onclick="filterClasses('all')" class="tab-btn active px-5 py-2 rounded-full text-sm font-bold bg-chemAccent text-chemDark transition">සියලුම පන්ති</button>
+                <button onclick="filterClasses('2026')" class="tab-btn px-5 py-2 rounded-full text-sm font-semibold glass-card text-slate-300 hover:text-white transition">2026 A/L</button>
+                <button onclick="filterClasses('2027')" class="tab-btn px-5 py-2 rounded-full text-sm font-semibold glass-card text-slate-300 hover:text-white transition">2027 A/L</button>
+            </div>
+
+            <!-- Timetable Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="class-list">
+                <!-- Class 1 -->
+                <div class="class-card glass-card p-6 rounded-2xl border-l-4 border-chemAccent" data-batch="2026">
+                    <div class="flex justify-between items-start mb-3">
+                        <span class="bg-chemAccent/20 text-chemAccent text-xs font-bold px-3 py-1 rounded-full en-font">2026 A/L THEORY</span>
+                        <span class="text-xs text-slate-400"><i class="fa-solid fa-globe text-chemAccent mr-1"></i> Zoom Online</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">2026 සිද්ධාන්ත පන්තිය</h3>
+                    <p class="text-sm text-slate-300 mb-4">මුල සිට සියලුම ඒකක ආවරණය කරමින් විභාගයට සූදානම් කරන ප්‍රධාන පන්තිය.</p>
+                    <div class="space-y-2 text-sm text-slate-300 border-t border-slate-700 pt-3">
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">දිනය:</span>
+                            <span class="font-semibold text-white">සෑම සෙනසුරාදා දිනකම</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">වේලාව:</span>
+                            <span class="font-semibold text-chemAccent en-font">8:00 AM - 12:30 PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Class 2 -->
+                <div class="class-card glass-card p-6 rounded-2xl border-l-4 border-chemBlue" data-batch="2026">
+                    <div class="flex justify-between items-start mb-3">
+                        <span class="bg-chemBlue/20 text-chemBlue text-xs font-bold px-3 py-1 rounded-full en-font">2026 REVISION & PAPER</span>
+                        <span class="text-xs text-slate-400"><i class="fa-solid fa-globe text-chemBlue mr-1"></i> Zoom Online</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">2026 පුනරීක්ෂණ සහ ප්‍රශ්න පත්‍ර</h3>
+                    <p class="text-sm text-slate-300 mb-4">කෙටි කාලයකින් සම්පූර්ණ විෂය නිර්දේශය ආවරණය සහ ඉලක්කගත ප්‍රශ්න පත්‍ර සාකච්ඡාව.</p>
+                    <div class="space-y-2 text-sm text-slate-300 border-t border-slate-700 pt-3">
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">දිනය:</span>
+                            <span class="font-semibold text-white">සෑම බදාදා දිනකම</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">වේලාව:</span>
+                            <span class="font-semibold text-chemBlue en-font">7:00 PM - 10:30 PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Class 3 -->
+                <div class="class-card glass-card p-6 rounded-2xl border-l-4 border-purple-500" data-batch="2027">
+                    <div class="flex justify-between items-start mb-3">
+                        <span class="bg-purple-500/20 text-purple-400 text-xs font-bold px-3 py-1 rounded-full en-font">2027 A/L THEORY</span>
+                        <span class="text-xs text-slate-400"><i class="fa-solid fa-globe text-purple-400 mr-1"></i> Zoom Online</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">2027 නව සිද්ධාන්ත පන්තිය</h3>
+                    <p class="text-sm text-slate-300 mb-4">O/L අවසන් කළ සිසුන් වෙනුවෙන් මූලික රසායන විද්‍යා සංකල්පවල සිට අරඹන පන්තිය.</p>
+                    <div class="space-y-2 text-sm text-slate-300 border-t border-slate-700 pt-3">
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">දිනය:</span>
+                            <span class="font-semibold text-white">සෑම ඉරිදා දිනකම</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">වේලාව:</span>
+                            <span class="font-semibold text-purple-400 en-font">3:00 PM - 6:30 PM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Free Study Materials Section -->
+    <section id="resources" class="py-16 px-4 bg-chemDark/50">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-10">
+                <h2 class="text-2xl sm:text-3xl font-bold">නොමිලේ ලබාදෙන නිබන්ධන (Free Resources)</h2>
+                <p class="text-slate-400 text-sm mt-2">ඕනෑම සිසුවෙකුට පහත කෙටි සටහන් සහ ප්‍රශ්න පත්‍ර නොමිලේ ඩවුන්ලෝඩ් කරගත හැක.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- Resource 1 -->
+                <div class="glass-card p-5 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <i class="fa-solid fa-file-pdf text-3xl text-red-400"></i>
+                            <span class="text-xs bg-slate-800 px-2.5 py-1 rounded text-slate-300 en-font">PDF • 2.4 MB</span>
+                        </div>
+                        <h4 class="font-bold text-white mb-1">කාබනික රසායනය (Organic) පරිවර්තන සටහන</h4>
+                        <p class="text-xs text-slate-400 mb-4">සියලුම ප්‍රතික්‍රියා එකම පිටුවකින් මතක තබා ගැනීමේ සිතියම.</p>
+                    </div>
+                    <!-- Google Drive Link එක මෙතනට දාන්න -->
+                    <a href="#register" class="w-full py-2 text-center rounded-lg bg-slate-800 hover:bg-chemAccent hover:text-chemDark text-sm font-semibold transition">
+                        <i class="fa-solid fa-download mr-1"></i> Download Tute
+                    </a>
+                </div>
+
+                <!-- Resource 2 -->
+                <div class="glass-card p-5 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <i class="fa-solid fa-file-pdf text-3xl text-red-400"></i>
+                            <span class="text-xs bg-slate-800 px-2.5 py-1 rounded text-slate-300 en-font">PDF • 3.1 MB</span>
+                        </div>
+                        <h4 class="font-bold text-white mb-1">රසායනික ගණනය (Calculations) විශේෂ ගැටලු</h4>
+                        <p class="text-xs text-slate-400 mb-4">පසුගිය විභාග ගැටලු සහ පිළිතුරු විවරණය.</p>
+                    </div>
+                    <a href="#register" class="w-full py-2 text-center rounded-lg bg-slate-800 hover:bg-chemAccent hover:text-chemDark text-sm font-semibold transition">
+                        <i class="fa-solid fa-download mr-1"></i> Download Tute
+                    </a>
+                </div>
+
+                <!-- Resource 3 -->
+                <div class="glass-card p-5 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <i class="fa-solid fa-file-pdf text-3xl text-red-400"></i>
+                            <span class="text-xs bg-slate-800 px-2.5 py-1 rounded text-slate-300 en-font">PDF • 1.8 MB</span>
+                        </div>
+                        <h4 class="font-bold text-white mb-1">අකාබනික රසායනය (Inorganic) වර්ණ සටහන</h4>
+                        <p class="text-xs text-slate-400 mb-4">s, p, d ගොනු මූලද්‍රව්‍යවල සියලුම වර්ණ සහ අවක්ෂේප.</p>
+                    </div>
+                    <a href="#register" class="w-full py-2 text-center rounded-lg bg-slate-800 hover:bg-chemAccent hover:text-chemDark text-sm font-semibold transition">
+                        <i class="fa-solid fa-download mr-1"></i> Download Tute
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student Registration Section (Direct WhatsApp Integration) -->
+    <section id="register" class="py-16 px-4">
+        <div class="max-w-3xl mx-auto">
+            <div class="glass-card rounded-3xl p-6 sm:p-10 border border-chemAccent/30 shadow-2xl">
+                <div class="text-center mb-8">
+                    <span class="text-chemAccent text-xs font-bold uppercase tracking-wider en-font">ONLINE REGISTRATION</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold mt-1">පන්තියට ලියාපදිංචි වන්න</h2>
+                    <p class="text-slate-400 text-sm mt-2">පහත තොරතුරු පුරවා WhatsApp හරහා කෙලින්ම අපගේ කණ්ඩායමට සම්බන්ධ වන්න.</p>
+                </div>
+
+                <form id="regForm" onsubmit="sendToWhatsApp(event)" class="space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label class="block text-sm font-medium text-slate-300 mb-1.5">ශිෂ්‍යයාගේ නම *</label>
+                            <input type="text" id="studentName" required placeholder="උදා: කසුන් පෙරේරා" 
+                                class="w-full px-4 py-3 rounded-xl bg-chemDark border border-slate-700 text-white focus:outline-none focus:border-chemAccent text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-300 mb-1.5">විභාග වර්ෂය / පන්තිය *</label>
+                            <select id="studentBatch" required 
+                                class="w-full px-4 py-3 rounded-xl bg-chemDark border border-slate-700 text-white focus:outline-none focus:border-chemAccent text-sm">
+                                <option value="2026 A/L Theory">2026 A/L Theory</option>
+                                <option value="2026 A/L Revision & Paper">2026 A/L Revision & Paper</option>
+                                <option value="2027 A/L Theory">2027 A/L Theory</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label class="block text-sm font-medium text-slate-300 mb-1.5">පාසල (School) *</label>
+                            <input type="text" id="studentSchool" required placeholder="ඔබේ පාසලේ නම" 
+                                class="w-full px-4 py-3 rounded-xl bg-chemDark border border-slate-700 text-white focus:outline-none focus:border-chemAccent text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-300 mb-1.5">දිස්ත්‍රික්කය (District) *</label>
+                            <input type="text" id="studentDistrict" required placeholder="උදා: කොළඹ / ගම්පහ / මහනුවර" 
+                                class="w-full px-4 py-3 rounded-xl bg-chemDark border border-slate-700 text-white focus:outline-none focus:border-chemAccent text-sm">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-slate-300 mb-1.5">ඔබගේ WhatsApp දුරකථන අංකය *</label>
+                        <input type="tel" id="studentPhone" required placeholder="07X XXXXXXX" 
+                            class="w-full px-4 py-3 rounded-xl bg-chemDark border border-slate-700 text-white focus:outline-none focus:border-chemAccent text-sm en-font">
+                    </div>
+
+                    <button type="submit" 
+                        class="w-full py-4 bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-600 hover:to-emerald-700 text-white font-bold rounded-xl shadow-lg transition flex items-center justify-center gap-2 text-base">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span>WhatsApp හරහා ලියාපදිංචි වන්න</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800 bg-chemDark py-10 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="text-center md:text-left">
+                <h3 class="en-font font-bold text-lg text-white">NAYANTHA DISSANAYAKE</h3>
+                <p class="text-xs text-slate-400 mt-1">A/L Chemistry Online Academy • Sri Lanka</p>
+            </div>
+
+            <!-- Social Links -->
+            <div class="flex space-x-4">
+                <a href="#" class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-slate-300 hover:text-chemAccent transition">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+                <a href="#" class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-slate-300 hover:text-chemAccent transition">
+                    <i class="fa-brands fa-telegram"></i>
+                </a>
+                <a href="#" class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-slate-300 hover:text-chemAccent transition">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+            </div>
+
+            <p class="text-xs text-slate-500 text-center md:text-right">
+                &copy; 2026 Nayantha Dissanayake Chemistry. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/94700000000?text=Hello%20Sir,%20I%20would%20like%20to%20get%20details%20about%20A/L%20Chemistry%20Online%20Classes." 
+       target="_blank" 
+       class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-green-500 hover:bg-green-600 text-white rounded-full shadow-2xl flex items-center justify-center text-3xl transition hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- JavaScript for Interactivity -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Timetable Filter Function
+        function filterClasses(batch) {
+            const cards = document.querySelectorAll('.class-card');
+            const buttons = document.querySelectorAll('.tab-btn');
+
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-chemAccent', 'text-chemDark', 'font-bold');
+                btn.classList.add('glass-card', 'text-slate-300');
+            });
+
+            event.target.classList.remove('glass-card', 'text-slate-300');
+            event.target.classList.add('bg-chemAccent', 'text-chemDark', 'font-bold');
+
+            cards.forEach(card => {
+                if (batch === 'all' || card.getAttribute('data-batch') === batch) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // Send Registration Details to WhatsApp
+        function sendToWhatsApp(e) {
+            e.preventDefault();
+
+            // ⚠️ වැදගත්: පහත නම්බර් එකට සර්ගේ ඇත්ත WhatsApp නම්බර් එක දාන්න (94 සමඟ)
+            const teacherWhatsAppNumber = "94700000000"; 
+
+            const name = document.getElementById('studentName').value;
+            const batch = document.getElementById('studentBatch').value;
+            const school = document.getElementById('studentSchool').value;
+            const district = document.getElementById('studentDistrict').value;
+            const phone = document.getElementById('studentPhone').value;
+
+            const message = `*A/L Chemistry Online - නව ලියාපදිංචියක්*%0A%0A` +
+                            `👤 *නම:* ${name}%0A` +
+                            `📚 *පන්තිය:* ${batch}%0A` +
+                            `🏫 *පාසල:* ${school}%0A` +
+                            `📍 *දිස්ත්‍රික්කය:* ${district}%0A` +
+                            `📱 *WhatsApp අංකය:* ${phone}%0A%0A` +
+                            `කරුණාකර පන්තියට සම්බන්ධ වීමේ විස්තර එවන්න.`;
+
+            const whatsappURL = `https://wa.me/${teacherWhatsAppNumber}?text=${message}`;
+            window.open(whatsappURL, '_blank');
+        }
+    </script>
+</body>
+</html>
