@@ -166,7 +166,7 @@
 
                 <!-- Mobile Menu Button -->
                 <div class="md:hidden">
-                    <button id="mobile-menu-btn" class="text-slate-300 hover:text-white focus:outline-none transition transform active:scale-90">
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="text-slate-300 hover:text-white focus:outline-none transition transform active:scale-90">
                         <i class="fa-solid fa-bars text-2xl"></i>
                     </button>
                 </div>
@@ -315,9 +315,9 @@
 
             <!-- Tabs -->
             <div class="flex flex-wrap justify-center gap-3 mb-8" data-aos="fade-up" data-aos-delay="100">
-                <button onclick="filterClasses('all', event)" class="tab-btn active px-5 py-2 rounded-full text-sm font-bold bg-chemAccent text-chemDark transition transform hover:scale-105 active:scale-95">සියලුම පන්ති</button>
-                <button onclick="filterClasses('2026', event)" class="tab-btn px-5 py-2 rounded-full text-sm font-semibold glass-card text-slate-300 hover:text-white transition transform hover:scale-105 active:scale-95">2026 A/L</button>
-                <button onclick="filterClasses('2027', event)" class="tab-btn px-5 py-2 rounded-full text-sm font-semibold glass-card text-slate-300 hover:text-white transition transform hover:scale-105 active:scale-95">2027 A/L</button>
+                <button type="button" onclick="filterClasses('all', event)" class="tab-btn active px-5 py-2 rounded-full text-sm font-bold bg-chemAccent text-chemDark transition transform hover:scale-105 active:scale-95">සියලුම පන්ති</button>
+                <button type="button" onclick="filterClasses('2026', event)" class="tab-btn px-5 py-2 rounded-full text-sm font-semibold glass-card text-slate-300 hover:text-white transition transform hover:scale-105 active:scale-95">2026 A/L</button>
+                <button type="button" onclick="filterClasses('2027', event)" class="tab-btn px-5 py-2 rounded-full text-sm font-semibold glass-card text-slate-300 hover:text-white transition transform hover:scale-105 active:scale-95">2027 A/L</button>
             </div>
 
             <!-- Timetable Cards -->
@@ -456,12 +456,12 @@
                 <form id="regForm" onsubmit="sendToWhatsApp(event)" class="space-y-5">
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                         <div>
-                            <label class="block text-sm font-medium text-slate-300 mb-1.5">ශිෂ්‍යයාගේ නම *</label>
+                            <label for="studentName" class="block text-sm font-medium text-slate-300 mb-1.5">ශිෂ්‍යයාගේ නම *</label>
                             <input type="text" id="studentName" required placeholder="උදා: කසුන් පෙරේරා" 
                                 class="w-full px-4 py-3 rounded-xl bg-chemDark border border-slate-700 text-white focus:outline-none focus:border-chemAccent focus:ring-2 focus:ring-chemAccent/20 transition text-sm">
                         </div>
                         <div>
-                            <label class="block text-sm font-medium text-slate-300 mb-1.5">විභාග වර්ෂය / පන්තිය *</label>
+                            <label for="studentBatch" class="block text-sm font-medium text-slate-300 mb-1.5">විභාග වර්ෂය / පන්තිය *</label>
                             <select id="studentBatch" required 
                                 class="w-full px-4 py-3 rounded-xl bg-chemDark border border-slate-700 text-white focus:outline-none focus:border-chemAccent focus:ring-2 focus:ring-chemAccent/20 transition text-sm">
                                 <option value="2026 A/L Theory">2026 A/L Theory</option>
@@ -473,19 +473,19 @@
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                         <div>
-                            <label class="block text-sm font-medium text-slate-300 mb-1.5">පාසල (School) *</label>
+                            <label for="studentSchool" class="block text-sm font-medium text-slate-300 mb-1.5">පාසල (School) *</label>
                             <input type="text" id="studentSchool" required placeholder="ඔබේ පාසලේ නම" 
                                 class="w-full px-4 py-3 rounded-xl bg-chemDark border border-slate-700 text-white focus:outline-none focus:border-chemAccent focus:ring-2 focus:ring-chemAccent/20 transition text-sm">
                         </div>
                         <div>
-                            <label class="block text-sm font-medium text-slate-300 mb-1.5">දිස්ත්‍රික්කය (District) *</label>
+                            <label for="studentDistrict" class="block text-sm font-medium text-slate-300 mb-1.5">දිස්ත්‍රික්කය (District) *</label>
                             <input type="text" id="studentDistrict" required placeholder="උදා: කොළඹ / ගම්පහ / මහනුවර" 
                                 class="w-full px-4 py-3 rounded-xl bg-chemDark border border-slate-700 text-white focus:outline-none focus:border-chemAccent focus:ring-2 focus:ring-chemAccent/20 transition text-sm">
                         </div>
                     </div>
 
                     <div>
-                        <label class="block text-sm font-medium text-slate-300 mb-1.5">ඔබගේ WhatsApp දුරකථන අංකය *</label>
+                        <label for="studentPhone" class="block text-sm font-medium text-slate-300 mb-1.5">ඔබගේ WhatsApp දුරකථන අංකය *</label>
                         <input type="tel" id="studentPhone" required placeholder="07X XXXXXXX" 
                             class="w-full px-4 py-3 rounded-xl bg-chemDark border border-slate-700 text-white focus:outline-none focus:border-chemAccent focus:ring-2 focus:ring-chemAccent/20 transition text-sm en-font">
                     </div>
@@ -510,13 +510,13 @@
 
             <!-- Social Links -->
             <div class="flex space-x-4">
-                <a href="#" class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-slate-300 hover:text-chemAccent hover:-translate-y-1 transition-all">
+                <a href="#" aria-label="YouTube" class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-slate-300 hover:text-chemAccent hover:-translate-y-1 transition-all">
                     <i class="fa-brands fa-youtube"></i>
                 </a>
-                <a href="#" class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-slate-300 hover:text-chemAccent hover:-translate-y-1 transition-all">
+                <a href="#" aria-label="Telegram" class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-slate-300 hover:text-chemAccent hover:-translate-y-1 transition-all">
                     <i class="fa-brands fa-telegram"></i>
                 </a>
-                <a href="#" class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-slate-300 hover:text-chemAccent hover:-translate-y-1 transition-all">
+                <a href="#" aria-label="Facebook" class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-slate-300 hover:text-chemAccent hover:-translate-y-1 transition-all">
                     <i class="fa-brands fa-facebook-f"></i>
                 </a>
             </div>
@@ -529,7 +529,7 @@
 
     <!-- Floating WhatsApp Button -->
     <a href="https://wa.me/94700000000?text=Hello%20Sir,%20I%20would%20like%20to%20get%20details%20about%20A/L%20Chemistry%20Online%20Classes." 
-       target="_blank" 
+       target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"
        class="wa-pulse fixed bottom-6 right-6 z-50 w-14 h-14 bg-green-500 hover:bg-green-600 text-white rounded-full shadow-2xl flex items-center justify-center text-3xl transition hover:scale-110 active:scale-95">
         <i class="fa-brands fa-whatsapp"></i>
     </a>
@@ -539,13 +539,42 @@
 
     <!-- JavaScript for Interactivity & Animations -->
     <script>
-        // Initialize AOS Animations
+        // Initialize AOS Animations (continuous replay on scroll up/down)
         AOS.init({
-            once: true,
-            offset: 60,
+            once: false,
+            mirror: true,
+            offset: 40,
             duration: 700,
             easing: 'ease-out-cubic'
         });
+
+        // Ensure elements near/above viewport or after anchor jumps never stay stuck invisible
+        function refreshAOSAnimations() {
+            if (typeof AOS !== 'undefined') {
+                AOS.refreshHard();
+            }
+            document.querySelectorAll('[data-aos]').forEach((el) => {
+                const rect = el.getBoundingClientRect();
+                if (rect.top < window.innerHeight * 0.98) {
+                    el.classList.add('aos-animate');
+                }
+            });
+        }
+
+        window.addEventListener('load', () => {
+            refreshAOSAnimations();
+            setTimeout(refreshAOSAnimations, 150);
+            setTimeout(refreshAOSAnimations, 500);
+        });
+
+        window.addEventListener('hashchange', () => {
+            setTimeout(refreshAOSAnimations, 100);
+            setTimeout(refreshAOSAnimations, 450);
+        });
+
+        window.addEventListener('scroll', () => {
+            requestAnimationFrame(refreshAOSAnimations);
+        }, { passive: true });
 
         // Mobile Menu Toggle
         const mobileBtn = document.getElementById('mobile-menu-btn');
@@ -562,7 +591,7 @@
             } else {
                 nav.classList.remove('shadow-xl', 'bg-chemDark/90');
             }
-        });
+        }, { passive: true });
 
         // Timetable Filter Function with Smooth Re-animation
         function filterClasses(batch, e) {
@@ -574,13 +603,17 @@
                 btn.classList.add('glass-card', 'text-slate-300');
             });
 
-            e.target.classList.remove('glass-card', 'text-slate-300');
-            e.target.classList.add('bg-chemAccent', 'text-chemDark', 'font-bold');
+            if (e && e.target) {
+                const clickedBtn = e.target.closest('.tab-btn') || e.target;
+                clickedBtn.classList.remove('glass-card', 'text-slate-300');
+                clickedBtn.classList.add('bg-chemAccent', 'text-chemDark', 'font-bold');
+            }
 
             cards.forEach(card => {
                 card.classList.remove('animate-filter');
                 if (batch === 'all' || card.getAttribute('data-batch') === batch) {
                     card.style.display = 'block';
+                    card.classList.add('aos-animate');
                     void card.offsetWidth; // Trigger reflow for animation restart
                     card.classList.add('animate-filter');
                 } else {
@@ -611,7 +644,7 @@
                             `කරුණාකර පන්තියට සම්බන්ධ වීමේ විස්තර එවන්න.`;
 
             const whatsappURL = `https://wa.me/${teacherWhatsAppNumber}?text=${message}`;
-            window.open(whatsappURL, '_blank');
+            window.open(whatsappURL, '_blank', 'noopener,noreferrer');
         }
 
         // Molecular Particle Background Animation
@@ -623,7 +656,10 @@
             canvas.width = window.innerWidth;
             canvas.height = window.innerHeight;
         }
-        window.addEventListener('resize', resizeCanvas);
+        window.addEventListener('resize', () => {
+            resizeCanvas();
+            initParticles();
+        });
         resizeCanvas();
 
         class Molecule {
