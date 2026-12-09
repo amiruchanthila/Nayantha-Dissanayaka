@@ -142,13 +142,17 @@
                 </div>
 
                 <!-- Desktop Menu -->
-                <div class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                <div class="hidden md:flex items-center space-x-7 text-sm font-medium">
                     <a href="#home" class="text-slate-300 hover:text-chemAccent transition relative group">
                         මුල් පිටුව
                         <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-chemAccent transition-all duration-300 group-hover:w-full"></span>
                     </a>
                     <a href="#features" class="text-slate-300 hover:text-chemAccent transition relative group">
                         පන්තියේ විශේෂතා
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-chemAccent transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="#lessons" class="text-slate-300 hover:text-chemAccent transition relative group">
+                        Free පාඩම්
                         <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-chemAccent transition-all duration-300 group-hover:w-full"></span>
                     </a>
                     <a href="#timetable" class="text-slate-300 hover:text-chemAccent transition relative group">
@@ -177,6 +181,7 @@
         <div id="mobile-menu" class="hidden md:hidden bg-chemCard/95 backdrop-blur-xl border-b border-slate-700 px-4 pt-2 pb-4 space-y-2 transition-all duration-300">
             <a href="#home" class="block py-2 text-slate-200 hover:text-chemAccent transition">මුල් පිටුව</a>
             <a href="#features" class="block py-2 text-slate-200 hover:text-chemAccent transition">පන්තියේ විශේෂතා</a>
+            <a href="#lessons" class="block py-2 text-slate-200 hover:text-chemAccent transition">Free පාඩම් (YouTube)</a>
             <a href="#timetable" class="block py-2 text-slate-200 hover:text-chemAccent transition">කාලසටහන</a>
             <a href="#resources" class="block py-2 text-slate-200 hover:text-chemAccent transition">Free Tutes</a>
             <a href="#register" class="block py-2 text-center bg-chemAccent text-chemDark font-bold rounded-lg mt-2 hover:opacity-90 transition">ලියාපදිංචි වන්න</a>
@@ -198,7 +203,7 @@
                 </h1>
                 
                 <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                    <strong class="text-white font-semibold" style="font-family: 'Noto Sans Sinhala', sans-serif;">ණයන්ත දිසානායක</strong> මෙහෙයවන උසස් පෙළ රසායන විද්‍යා පන්තිය. නිවසේ සිටම සුපැහැදිලි Live පන්ති, Tutes සහ විභාග ඉලක්කගත ප්‍රශ්න පත්‍ර සාකච්ඡා සමඟ සම්බන්ධ වන්න.
+                    <strong class="text-white font-semibold" style="font-family: 'Noto Sans Sinhala', sans-serif;">නියන්ත දිසානායක</strong> මෙහෙයවන උසස් පෙළ රසායන විද්‍යා පන්තිය. නිවසේ සිටම සුපැහැදිලි Live පන්ති, Tutes සහ විභාග ඉලක්කගත ප්‍රශ්න පත්‍ර සාකච්ඡා සමඟ සම්බන්ධ වන්න.
                 </p>
 
                 <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
@@ -206,9 +211,9 @@
                         <span>පන්තියට සම්බන්ධ වන්න</span>
                         <i class="fa-solid fa-arrow-right transition-transform duration-300 group-hover:translate-x-1.5"></i>
                     </a>
-                    <a href="#timetable" class="w-full sm:w-auto px-8 py-3.5 glass-card text-white font-semibold rounded-xl hover:border-chemAccent hover:scale-105 active:scale-95 transition flex items-center justify-center gap-2">
-                        <i class="fa-regular fa-calendar-days text-chemAccent"></i>
-                        <span>කාලසටහන බලන්න</span>
+                    <a href="#lessons" class="w-full sm:w-auto px-8 py-3.5 glass-card text-white font-semibold rounded-xl hover:border-chemAccent hover:scale-105 active:scale-95 transition flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-youtube text-red-500 text-lg"></i>
+                        <span>නොමිලේ පාඩම් නරඹන්න</span>
                     </a>
                 </div>
 
@@ -305,8 +310,36 @@
         </div>
     </section>
 
+    <!-- Free YouTube Video Lessons Section -->
+    <section id="lessons" class="relative z-10 py-16 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-10" data-aos="fade-up">
+                <span class="inline-flex items-center gap-1.5 text-red-400 text-xs font-bold uppercase tracking-wider en-font mb-1">
+                    <i class="fa-brands fa-youtube text-base"></i> YOUTUBE FREE LESSONS
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-bold">නොමිලේ නැරඹිය හැකි වීඩියෝ පාඩම්</h2>
+                <p class="text-slate-400 text-sm sm:text-base mt-2">
+                    සර්ගේ නිල YouTube නාලිකාවේ පළ කර ඇති විශේෂ පාඩම් සහ පසුගිය විභාග ප්‍රශ්න සාකච්ඡා සෘජුවම මෙතැනින් නරඹන්න.
+                </p>
+            </div>
+
+            <!-- Video Grid (Populated via JS for easy editing) -->
+            <div id="youtube-lessons-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+            <!-- View Full Channel CTA -->
+            <div class="text-center mt-10" data-aos="fade-up">
+                <a href="https://www.youtube.com/@Nayantha_dissanayaka?sub_confirmation=1" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2.5 px-7 py-3 rounded-full bg-red-600 hover:bg-red-700 text-white font-bold text-sm shadow-lg shadow-red-600/25 hover:scale-105 active:scale-95 transition">
+                    <i class="fa-brands fa-youtube text-xl"></i>
+                    <span>සියලුම Free පාඩම් සඳහා YouTube Channel එකට පිවිසෙන්න</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
     <!-- Class Timetable Section -->
-    <section id="timetable" class="relative z-10 py-16 px-4">
+    <section id="timetable" class="relative z-10 py-16 px-4 bg-chemDark/50">
         <div class="max-w-5xl mx-auto">
             <div class="text-center mb-10" data-aos="fade-up">
                 <h2 class="text-2xl sm:text-3xl font-bold">2026 / 2027 පන්ති කාලසටහන</h2>
@@ -386,7 +419,7 @@
     </section>
 
     <!-- Free Study Materials Section -->
-    <section id="resources" class="relative z-10 py-16 px-4 bg-chemDark/50">
+    <section id="resources" class="relative z-10 py-16 px-4">
         <div class="max-w-5xl mx-auto">
             <div class="text-center mb-10" data-aos="fade-up">
                 <h2 class="text-2xl sm:text-3xl font-bold">නොමිලේ ලබාදෙන නිබන්ධන (Free Resources)</h2>
@@ -444,7 +477,7 @@
     </section>
 
     <!-- Student Registration Section (Direct WhatsApp Integration) -->
-    <section id="register" class="relative z-10 py-16 px-4">
+    <section id="register" class="relative z-10 py-16 px-4 bg-chemDark/50">
         <div class="max-w-3xl mx-auto" data-aos="fade-up" data-aos-duration="800">
             <div class="glass-card rounded-3xl p-6 sm:p-10 border border-chemAccent/30 shadow-2xl">
                 <div class="text-center mb-8">
@@ -510,13 +543,13 @@
 
             <!-- Social Links -->
             <div class="flex space-x-4">
-                <a href="https://www.youtube.com/@Nayantha_dissanayaka" aria-label="YouTube" class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-slate-300 hover:text-chemAccent hover:-translate-y-1 transition-all">
+                <a href="https://www.youtube.com/@Nayantha_dissanayaka" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-slate-300 hover:text-chemAccent hover:-translate-y-1 transition-all">
                     <i class="fa-brands fa-youtube"></i>
                 </a>
-                <a href="t.me/physicspastpapers1" aria-label="Telegram" class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-slate-300 hover:text-chemAccent hover:-translate-y-1 transition-all">
+                <a href="https://t.me/physicspastpapers1" target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-slate-300 hover:text-chemAccent hover:-translate-y-1 transition-all">
                     <i class="fa-brands fa-telegram"></i>
                 </a>
-                <a href="facebook.com/share/1CLP7H8Kdi" aria-label="Facebook" class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-slate-300 hover:text-chemAccent hover:-translate-y-1 transition-all">
+                <a href="https://www.facebook.com/share/1CLP7H8Kdi" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-slate-300 hover:text-chemAccent hover:-translate-y-1 transition-all">
                     <i class="fa-brands fa-facebook-f"></i>
                 </a>
             </div>
@@ -526,7 +559,7 @@
                     &copy; 2026 Nayantha Dissanayake Chemistry. All Rights Reserved.
                 </p>
                 <p class="text-xs text-slate-400 en-font">
-                    Built by <a href="https://siravis-web-studio.vercel.app" class="text-chemAccent font-semibold hover:underline transition">Siravis Web Studio</a>
+                    Built by <a href="https://siravis-web-studio.vercel.app" target="_blank" rel="noopener noreferrer" class="text-chemAccent font-semibold hover:underline transition">Siravis Web Studio</a>
                 </p>
             </div>
         </div>
@@ -544,6 +577,107 @@
 
     <!-- JavaScript for Interactivity & Animations -->
     <script>
+        // ==========================================
+        // 🎬 FREE YOUTUBE LESSONS CONFIGURATION
+        // සර්ගේ YouTube වීඩියෝ ලින්ක් එකේ v= එකට පස්සේ තියෙන ID එක පහත videoId වලට දාන්න.
+        // උදා: https://www.youtube.com/watch?v=dQw4w9WgXcQ නම් videoId: "dQw4w9WgXcQ"
+        // ==========================================
+        const freeLessons = [
+            {
+                title: "පරමාණුක ව්‍යුහය (Atomic Structure) - සම්පූර්ණ සිද්ධාන්ත",
+                tag: "UNIT 01 • THEORY",
+                duration: "Full Lesson",
+                videoId: "" // සර්ගේ YouTube Video ID එක මෙතනට දාන්න (හිස්ව තිබුණොත් Channel එකට යොමු වේ)
+            },
+            {
+                title: "රසායනික ගණනය (Calculations) - විභාග ගැටලු විසඳීම",
+                tag: "UNIT 03 • CALCULATIONS",
+                duration: "Past Papers",
+                videoId: "" // සර්ගේ YouTube Video ID එක මෙතනට දාන්න
+            },
+            {
+                title: "කාබනික රසායනය (Organic Chemistry) - පරිවර්තන රහස්",
+                tag: "ORGANIC • REVISION",
+                duration: "Special Class",
+                videoId: "" // සර්ගේ YouTube Video ID එක මෙතනට දාන්න
+            }
+        ];
+
+        function renderYouTubeLessons() {
+            const grid = document.getElementById('youtube-lessons-grid');
+            if (!grid) return;
+
+            grid.innerHTML = freeLessons.map((lesson, idx) => {
+                const hasVideo = lesson.videoId && lesson.videoId.trim() !== "";
+                const thumbUrl = hasVideo
+                    ? `https://img.youtube.com/vi/${lesson.videoId.trim()}/hqdefault.jpg`
+                    : "https://yt3.ggpht.com/N5ESGPwODI0Z8EnT47uSxNyaMG3OTweDsnPrUa27Ug3sFphPE_Zncdyt6KdH3mRsMTnl800RqQ=s176-c-k-c0x00ffffff-no-rj-mo";
+
+                return `
+                <div class="glass-card hover-card rounded-2xl overflow-hidden flex flex-col justify-between group" data-aos="fade-up" data-aos-delay="${(idx + 1) * 100}">
+                    <div>
+                        <div class="relative aspect-video bg-chemDark overflow-hidden" id="video-box-${idx}">
+                            <img src="${thumbUrl}" alt="${lesson.title}" class="w-full h-full ${hasVideo ? 'object-cover' : 'object-contain p-6 opacity-80'} transition-transform duration-500 group-hover:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-chemDark/90 via-chemDark/30 to-transparent flex items-center justify-center">
+                                ${hasVideo ? `
+                                <button type="button" onclick="playLessonVideo(${idx}, '${lesson.videoId.trim()}')" aria-label="Play Video"
+                                    class="w-14 h-14 rounded-full bg-red-600 hover:bg-red-500 text-white flex items-center justify-center text-xl shadow-xl shadow-red-600/40 transition transform group-hover:scale-110">
+                                    <i class="fa-solid fa-play ml-1"></i>
+                                </button>
+                                ` : `
+                                <a href="https://www.youtube.com/@Nayantha_dissanayaka" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube"
+                                    class="w-14 h-14 rounded-full bg-red-600 hover:bg-red-500 text-white flex items-center justify-center text-xl shadow-xl shadow-red-600/40 transition transform group-hover:scale-110">
+                                    <i class="fa-brands fa-youtube"></i>
+                                </a>
+                                `}
+                            </div>
+                            <span class="absolute top-3 left-3 bg-chemDark/85 backdrop-blur-md border border-chemAccent/30 text-chemAccent text-[11px] font-bold px-2.5 py-1 rounded-full en-font">
+                                ${lesson.tag}
+                            </span>
+                            <span class="absolute bottom-2.5 right-3 bg-black/75 text-slate-200 text-[11px] px-2 py-0.5 rounded en-font">
+                                ${lesson.duration}
+                            </span>
+                        </div>
+                        <div class="p-5">
+                            <h3 class="font-bold text-white text-base leading-snug group-hover:text-chemAccent transition-colors">
+                                ${lesson.title}
+                            </h3>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5">
+                        ${hasVideo ? `
+                        <button type="button" onclick="playLessonVideo(${idx}, '${lesson.videoId.trim()}')"
+                            class="w-full py-2.5 rounded-xl bg-slate-800 hover:bg-red-600 text-white text-sm font-semibold transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-circle-play"></i> <span>පාඩම නරඹන්න</span>
+                        </button>
+                        ` : `
+                        <a href="https://www.youtube.com/@Nayantha_dissanayaka" target="_blank" rel="noopener noreferrer"
+                            class="w-full py-2.5 rounded-xl bg-slate-800 hover:bg-red-600 text-white text-sm font-semibold transition flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-youtube"></i> <span>YouTube හි නරඹන්න</span>
+                        </a>
+                        `}
+                    </div>
+                </div>
+                `;
+            }).join('');
+        }
+
+        function playLessonVideo(idx, videoId) {
+            const box = document.getElementById(`video-box-${idx}`);
+            if (!box || !videoId) return;
+            box.innerHTML = `
+                <iframe class="w-full h-full"
+                    src="https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0"
+                    title="YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
+            `;
+        }
+
+        renderYouTubeLessons();
+
         // Initialize AOS Animations (continuous replay on scroll up/down)
         AOS.init({
             once: false,
