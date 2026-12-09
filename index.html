@@ -188,8 +188,46 @@
         </div>
     </nav>
 
+    <!-- Top Latest Update Banner (සර්ගේ අලුත්ම YouTube Update එක) -->
+    <div id="latest-update-bar" class="relative z-20 pt-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="glass-card border border-chemAccent/40 rounded-2xl px-4 py-3 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 shadow-lg shadow-chemAccent/10">
+                <div class="flex items-center gap-3 text-center sm:text-left">
+                    <span class="inline-flex items-center gap-1.5 bg-red-600 text-white text-[11px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shrink-0 en-font">
+                        <span class="w-1.5 h-1.5 rounded-full bg-white animate-ping"></span>
+                        NEW UPDATE
+                    </span>
+                    <p id="latest-update-text" class="text-xs sm:text-sm text-slate-200 font-medium">
+                        අලුත්ම YouTube පාඩම: <span class="text-chemAccent font-semibold">ද්විතීයික අන්තර්ක්‍රියා (Secondary Interactions) | Short Note</span>
+                    </p>
+                </div>
+                <button type="button" onclick="openLatestUpdateModal()"
+                    class="shrink-0 inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-chemAccent/15 hover:bg-chemAccent text-chemAccent hover:text-chemDark border border-chemAccent/40 text-xs font-bold transition">
+                    <i class="fa-brands fa-youtube text-sm"></i>
+                    <span>වීඩියෝව බලන්න</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Latest Update Video Popup Modal -->
+    <div id="update-video-modal" class="fixed inset-0 z-[60] hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4" onclick="closeLatestUpdateModal(event)">
+        <div class="relative w-full max-w-3xl glass-card rounded-2xl overflow-hidden border border-chemAccent/40 shadow-2xl" onclick="event.stopPropagation()">
+            <div class="flex items-center justify-between px-5 py-3.5 border-b border-slate-700 bg-chemDark/90">
+                <div class="flex items-center gap-2">
+                    <i class="fa-brands fa-youtube text-red-500 text-lg"></i>
+                    <span id="modal-video-title" class="text-sm font-bold text-white truncate">සර්ගේ අලුත්ම YouTube පාඩම</span>
+                </div>
+                <button type="button" onclick="closeLatestUpdateModal()" aria-label="Close Video" class="text-slate-400 hover:text-white text-xl px-2">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div id="modal-video-container" class="aspect-video bg-black w-full"></div>
+        </div>
+    </div>
+
     <!-- Hero Section -->
-    <section id="home" class="relative z-10 pt-28 pb-16 md:pt-36 md:pb-24 px-4">
+    <section id="home" class="relative z-10 pt-10 pb-16 md:pt-14 md:pb-24 px-4">
         <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <!-- Left Content -->
             <div class="space-y-6 text-center lg:text-left" data-aos="fade-right" data-aos-duration="900">
@@ -319,12 +357,12 @@
                 </span>
                 <h2 class="text-2xl sm:text-3xl font-bold">නොමිලේ නැරඹිය හැකි වීඩියෝ පාඩම්</h2>
                 <p class="text-slate-400 text-sm sm:text-base mt-2">
-                    සර්ගේ නිල YouTube නාලිකාවේ පළ කර ඇති විශේෂ පාඩම් සහ පසුගිය විභාග ප්‍රශ්න සාකච්ඡා සෘජුවම මෙතැනින් නරඹන්න.
+                    සර්ගේ නිල YouTube නාලිකාවේ පළ කර ඇති විශේෂ පාඩම් සහ Short Notes සෘජුවම මෙතැනින් නරඹන්න.
                 </p>
             </div>
 
-            <!-- Video Grid (Populated via JS for easy editing) -->
-            <div id="youtube-lessons-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+            <!-- Video Grid (Populated via JS) -->
+            <div id="youtube-lessons-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
 
             <!-- View Full Channel CTA -->
             <div class="text-center mt-10" data-aos="fade-up">
@@ -578,28 +616,71 @@
     <!-- JavaScript for Interactivity & Animations -->
     <script>
         // ==========================================
-        // 🎬 FREE YOUTUBE LESSONS CONFIGURATION
-        // සර්ගේ YouTube වීඩියෝ ලින්ක් එකේ v= එකට පස්සේ තියෙන ID එක පහත videoId වලට දාන්න.
-        // උදා: https://www.youtube.com/watch?v=dQw4w9WgXcQ නම් videoId: "dQw4w9WgXcQ"
+        // 🔥 TOP LATEST UPDATE VIDEO (සර්ගේ අලුත්ම update එක)
+        // අලුත් වීඩියෝවක් ආවම පහත title සහ videoId එක මාරු කරන්න
+        // ==========================================
+        const latestUpdate = {
+            title: "A/L Chemistry - ද්විතීයික අන්තර්ක්‍රියා (Secondary Interactions) | Short Note",
+            videoId: "KKCHXLLzCVo"
+        };
+
+        function openLatestUpdateModal() {
+            const modal = document.getElementById('update-video-modal');
+            const container = document.getElementById('modal-video-container');
+            const titleEl = document.getElementById('modal-video-title');
+            if (!modal || !container) return;
+
+            titleEl.textContent = latestUpdate.title;
+            container.innerHTML = `
+                <iframe class="w-full h-full"
+                    src="https://www.youtube.com/embed/${latestUpdate.videoId}?autoplay=1&rel=0"
+                    title="${latestUpdate.title}"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
+            `;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeLatestUpdateModal() {
+            const modal = document.getElementById('update-video-modal');
+            const container = document.getElementById('modal-video-container');
+            if (!modal || !container) return;
+
+            container.innerHTML = '';
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // ==========================================
+        // 🎬 FREE YOUTUBE LESSONS
         // ==========================================
         const freeLessons = [
             {
-                title: "පරමාණුක ව්‍යුහය (Atomic Structure) - සම්පූර්ණ සිද්ධාන්ත",
-                tag: "UNIT 01 • THEORY",
-                duration: "Full Lesson",
-                videoId: "" // සර්ගේ YouTube Video ID එක මෙතනට දාන්න (හිස්ව තිබුණොත් Channel එකට යොමු වේ)
+                title: "A/L Chemistry - ද්විතීයික අන්තර්ක්‍රියා (Secondary Interactions) | Short Note",
+                tag: "SHORT NOTE • FREE LESSON",
+                duration: "YouTube",
+                videoId: "KKCHXLLzCVo"
             },
             {
-                title: "රසායනික ගණනය (Calculations) - විභාග ගැටලු විසඳීම",
-                tag: "UNIT 03 • CALCULATIONS",
-                duration: "Past Papers",
-                videoId: "" // සර්ගේ YouTube Video ID එක මෙතනට දාන්න
+                title: "A/L Chemistry - II කාණ්ඩයේ තාප ස්ථායිතාවය (Thermal Stability of Group 2 Compounds)",
+                tag: "INORGANIC • FREE LESSON",
+                duration: "YouTube",
+                videoId: "9RKCv3GEEGI"
             },
             {
-                title: "කාබනික රසායනය (Organic Chemistry) - පරිවර්තන රහස්",
-                tag: "ORGANIC • REVISION",
-                duration: "Special Class",
-                videoId: "" // සර්ගේ YouTube Video ID එක මෙතනට දාන්න
+                title: "A/L Chemistry - Structure and Bonding Short Note (ව්‍යුහය හා බන්ධන)",
+                tag: "UNIT 02 • SHORT NOTE",
+                duration: "YouTube",
+                videoId: "bVc_S1Yly3U"
+            },
+            {
+                title: "A/L Chemistry - Polarization and Polarizability Short Note",
+                tag: "UNIT 02 • SHORT NOTE",
+                duration: "YouTube",
+                videoId: "jiWqjFc3UEU"
             }
         ];
 
@@ -608,28 +689,19 @@
             if (!grid) return;
 
             grid.innerHTML = freeLessons.map((lesson, idx) => {
-                const hasVideo = lesson.videoId && lesson.videoId.trim() !== "";
-                const thumbUrl = hasVideo
-                    ? `https://img.youtube.com/vi/${lesson.videoId.trim()}/hqdefault.jpg`
-                    : "https://yt3.ggpht.com/N5ESGPwODI0Z8EnT47uSxNyaMG3OTweDsnPrUa27Ug3sFphPE_Zncdyt6KdH3mRsMTnl800RqQ=s176-c-k-c0x00ffffff-no-rj-mo";
+                const videoId = lesson.videoId.trim();
+                const thumbUrl = `https://img.youtube.com/vi/${videoId}/hqdefault.jpg`;
 
                 return `
                 <div class="glass-card hover-card rounded-2xl overflow-hidden flex flex-col justify-between group" data-aos="fade-up" data-aos-delay="${(idx + 1) * 100}">
                     <div>
                         <div class="relative aspect-video bg-chemDark overflow-hidden" id="video-box-${idx}">
-                            <img src="${thumbUrl}" alt="${lesson.title}" class="w-full h-full ${hasVideo ? 'object-cover' : 'object-contain p-6 opacity-80'} transition-transform duration-500 group-hover:scale-105">
+                            <img src="${thumbUrl}" alt="${lesson.title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
                             <div class="absolute inset-0 bg-gradient-to-t from-chemDark/90 via-chemDark/30 to-transparent flex items-center justify-center">
-                                ${hasVideo ? `
-                                <button type="button" onclick="playLessonVideo(${idx}, '${lesson.videoId.trim()}')" aria-label="Play Video"
+                                <button type="button" onclick="playLessonVideo(${idx}, '${videoId}')" aria-label="Play Video"
                                     class="w-14 h-14 rounded-full bg-red-600 hover:bg-red-500 text-white flex items-center justify-center text-xl shadow-xl shadow-red-600/40 transition transform group-hover:scale-110">
                                     <i class="fa-solid fa-play ml-1"></i>
                                 </button>
-                                ` : `
-                                <a href="https://www.youtube.com/@Nayantha_dissanayaka" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube"
-                                    class="w-14 h-14 rounded-full bg-red-600 hover:bg-red-500 text-white flex items-center justify-center text-xl shadow-xl shadow-red-600/40 transition transform group-hover:scale-110">
-                                    <i class="fa-brands fa-youtube"></i>
-                                </a>
-                                `}
                             </div>
                             <span class="absolute top-3 left-3 bg-chemDark/85 backdrop-blur-md border border-chemAccent/30 text-chemAccent text-[11px] font-bold px-2.5 py-1 rounded-full en-font">
                                 ${lesson.tag}
@@ -645,17 +717,10 @@
                         </div>
                     </div>
                     <div class="px-5 pb-5">
-                        ${hasVideo ? `
-                        <button type="button" onclick="playLessonVideo(${idx}, '${lesson.videoId.trim()}')"
+                        <button type="button" onclick="playLessonVideo(${idx}, '${videoId}')"
                             class="w-full py-2.5 rounded-xl bg-slate-800 hover:bg-red-600 text-white text-sm font-semibold transition flex items-center justify-center gap-2">
                             <i class="fa-solid fa-circle-play"></i> <span>පාඩම නරඹන්න</span>
                         </button>
-                        ` : `
-                        <a href="https://www.youtube.com/@Nayantha_dissanayaka" target="_blank" rel="noopener noreferrer"
-                            class="w-full py-2.5 rounded-xl bg-slate-800 hover:bg-red-600 text-white text-sm font-semibold transition flex items-center justify-center gap-2">
-                            <i class="fa-brands fa-youtube"></i> <span>YouTube හි නරඹන්න</span>
-                        </a>
-                        `}
                     </div>
                 </div>
                 `;
