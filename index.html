@@ -142,7 +142,7 @@
                 </div>
 
                 <!-- Desktop Menu -->
-                <div class="hidden md:flex items-center space-x-7 text-sm font-medium">
+                <div class="hidden md:flex items-center space-x-6 text-sm font-medium">
                     <a href="#home" class="text-slate-300 hover:text-chemAccent transition relative group">
                         මුල් පිටුව
                         <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-chemAccent transition-all duration-300 group-hover:w-full"></span>
@@ -161,6 +161,10 @@
                     </a>
                     <a href="#resources" class="text-slate-300 hover:text-chemAccent transition relative group">
                         Free Tutes
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-chemAccent transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="#portal" class="text-chemAccent hover:text-white transition relative group font-semibold">
+                        <i class="fa-solid fa-user-lock mr-1"></i> Student Portal
                         <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-chemAccent transition-all duration-300 group-hover:w-full"></span>
                     </a>
                     <a href="#register" class="bg-chemAccent text-chemDark font-bold px-5 py-2 rounded-full hover:bg-opacity-90 hover:scale-105 active:scale-95 transition transform shadow-lg shadow-chemAccent/20">
@@ -184,50 +188,13 @@
             <a href="#lessons" class="block py-2 text-slate-200 hover:text-chemAccent transition">Free පාඩම් (YouTube)</a>
             <a href="#timetable" class="block py-2 text-slate-200 hover:text-chemAccent transition">කාලසටහන</a>
             <a href="#resources" class="block py-2 text-slate-200 hover:text-chemAccent transition">Free Tutes</a>
+            <a href="#portal" class="block py-2 text-chemAccent font-semibold hover:text-white transition"><i class="fa-solid fa-user-lock mr-1.5"></i> Student Portal (Login)</a>
             <a href="#register" class="block py-2 text-center bg-chemAccent text-chemDark font-bold rounded-lg mt-2 hover:opacity-90 transition">ලියාපදිංචි වන්න</a>
         </div>
     </nav>
 
-    <!-- Top Latest Update Banner (සර්ගේ අලුත්ම YouTube Update එක) -->
-    <div id="latest-update-bar" class="relative z-20 pt-20 px-4">
-        <div class="max-w-7xl mx-auto">
-            <div class="glass-card border border-chemAccent/40 rounded-2xl px-4 py-3 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 shadow-lg shadow-chemAccent/10">
-                <div class="flex items-center gap-3 text-center sm:text-left">
-                    <span class="inline-flex items-center gap-1.5 bg-red-600 text-white text-[11px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shrink-0 en-font">
-                        <span class="w-1.5 h-1.5 rounded-full bg-white animate-ping"></span>
-                        NEW UPDATE
-                    </span>
-                    <p id="latest-update-text" class="text-xs sm:text-sm text-slate-200 font-medium">
-                      <span class="text-chemAccent font-semibold">විශේෂ පණිවිඩයක් 2027 ට...</span>
-                    </p>
-                </div>
-                <button type="button" onclick="openLatestUpdateModal()"
-                    class="shrink-0 inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-chemAccent/15 hover:bg-chemAccent text-chemAccent hover:text-chemDark border border-chemAccent/40 text-xs font-bold transition">
-                    <i class="fa-brands fa-youtube text-sm"></i>
-                    <span>වීඩියෝව බලන්න</span>
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- Latest Update Video Popup Modal -->
-    <div id="update-video-modal" class="fixed inset-0 z-[60] hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4" onclick="closeLatestUpdateModal(event)">
-        <div class="relative w-full max-w-3xl glass-card rounded-2xl overflow-hidden border border-chemAccent/40 shadow-2xl" onclick="event.stopPropagation()">
-            <div class="flex items-center justify-between px-5 py-3.5 border-b border-slate-700 bg-chemDark/90">
-                <div class="flex items-center gap-2">
-                    <i class="fa-brands fa-youtube text-red-500 text-lg"></i>
-                    <span id="modal-video-title" class="text-sm font-bold text-white truncate">සර්ගේ අලුත්ම YouTube පාඩම</span>
-                </div>
-                <button type="button" onclick="closeLatestUpdateModal()" aria-label="Close Video" class="text-slate-400 hover:text-white text-xl px-2">
-                    <i class="fa-solid fa-xmark"></i>
-                </button>
-            </div>
-            <div id="modal-video-container" class="aspect-video bg-black w-full"></div>
-        </div>
-    </div>
-
     <!-- Hero Section -->
-    <section id="home" class="relative z-10 pt-10 pb-16 md:pt-14 md:pb-24 px-4">
+    <section id="home" class="relative z-10 pt-28 pb-16 md:pt-36 md:pb-24 px-4">
         <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <!-- Left Content -->
             <div class="space-y-6 text-center lg:text-left" data-aos="fade-right" data-aos-duration="900">
@@ -241,7 +208,7 @@
                 </h1>
                 
                 <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                    <strong class="text-white font-semibold" style="font-family: 'Noto Sans Sinhala', sans-serif;">ණයන්ත දිසානායක</strong> මෙහෙයවන උසස් පෙළ රසායන විද්‍යා පන්තිය. නිවසේ සිටම සුපැහැදිලි Live පන්ති, Tutes සහ විභාග ඉලක්කගත ප්‍රශ්න පත්‍ර සාකච්ඡා සමඟ සම්බන්ධ වන්න.
+                    <strong class="text-white font-semibold" style="font-family: 'Noto Sans Sinhala', sans-serif;">නියන්ත දිසානායක</strong> මෙහෙයවන උසස් පෙළ රසායන විද්‍යා පන්තිය. නිවසේ සිටම සුපැහැදිලි Live පන්ති, Tutes සහ විභාග ඉලක්කගත ප්‍රශ්න පත්‍ර සාකච්ඡා සමඟ සම්බන්ධ වන්න.
                 </p>
 
                 <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
@@ -357,12 +324,12 @@
                 </span>
                 <h2 class="text-2xl sm:text-3xl font-bold">නොමිලේ නැරඹිය හැකි වීඩියෝ පාඩම්</h2>
                 <p class="text-slate-400 text-sm sm:text-base mt-2">
-                    සර්ගේ නිල YouTube නාලිකාවේ පළ කර ඇති විශේෂ පාඩම් සහ Short Notes සෘජුවම මෙතැනින් නරඹන්න.
+                    සර්ගේ නිල YouTube නාලිකාවේ පළ කර ඇති විශේෂ පාඩම් සහ පසුගිය විභාග ප්‍රශ්න සාකච්ඡා සෘජුවම මෙතැනින් නරඹන්න.
                 </p>
             </div>
 
-            <!-- Video Grid (Populated via JS) -->
-            <div id="youtube-lessons-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+            <!-- Video Grid (Populated via JS for easy editing) -->
+            <div id="youtube-lessons-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
 
             <!-- View Full Channel CTA -->
             <div class="text-center mt-10" data-aos="fade-up">
@@ -514,6 +481,137 @@
         </div>
     </section>
 
+    <!-- Student Portal Section (Login / Register + Bank Slip Submit + Paid Lessons) -->
+    <section id="portal" class="relative z-10 py-16 px-4">
+        <div class="max-w-4xl mx-auto" data-aos="fade-up" data-aos-duration="800">
+            <div class="glass-card rounded-3xl p-6 sm:p-10 border border-chemBlue/40 shadow-2xl">
+                <div class="text-center mb-8">
+                    <span class="inline-flex items-center gap-1.5 text-chemAccent text-xs font-bold uppercase tracking-wider en-font">
+                        <i class="fa-solid fa-shield-halved"></i> STUDENT PORTAL • RECORDINGS & TUTES
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl font-bold mt-1">ශිෂ්‍ය පිවිසුම (Student Login & Payment)</h2>
+                    <p class="text-slate-400 text-sm mt-2">
+                        පන්ති ගාස්තු ගෙවා Slip Reference එක ඇතුළත් කර, Approve වූ පසු Recordings සහ විශේෂ Tutes ලබාගන්න.
+                    </p>
+                </div>
+
+                <!-- Logged Out View: Login / Create Account Tabs -->
+                <div id="portal-auth-view">
+                    <div class="flex justify-center gap-3 mb-6">
+                        <button type="button" id="tab-login-btn" onclick="switchPortalTab('login')" class="px-6 py-2 rounded-full text-sm font-bold bg-chemAccent text-chemDark transition">
+                            Login වන්න
+                        </button>
+                        <button type="button" id="tab-signup-btn" onclick="switchPortalTab('signup')" class="px-6 py-2 rounded-full text-sm font-semibold glass-card text-slate-300 hover:text-white transition">
+                            නව ගිණුමක් සාදන්න
+                        </button>
+                    </div>
+
+                    <div id="portal-auth-msg" class="hidden mb-4 p-3 rounded-xl text-sm text-center"></div>
+
+                    <!-- Login Form -->
+                    <form id="portalLoginForm" onsubmit="handlePortalLogin(event)" class="space-y-4 max-w-md mx-auto">
+                        <div>
+                            <label for="loginEmail" class="block text-sm font-medium text-slate-300 mb-1">Email ලිපිනය *</label>
+                            <input type="email" id="loginEmail" required placeholder="student@gmail.com"
+                                class="w-full px-4 py-3 rounded-xl bg-chemDark border border-slate-700 text-white focus:outline-none focus:border-chemAccent text-sm en-font">
+                        </div>
+                        <div>
+                            <label for="loginPassword" class="block text-sm font-medium text-slate-300 mb-1">Password *</label>
+                            <input type="password" id="loginPassword" required placeholder="••••••••"
+                                class="w-full px-4 py-3 rounded-xl bg-chemDark border border-slate-700 text-white focus:outline-none focus:border-chemAccent text-sm en-font">
+                        </div>
+                        <button type="submit" id="loginSubmitBtn"
+                            class="w-full py-3.5 bg-gradient-to-r from-chemAccent to-chemBlue text-chemDark font-bold rounded-xl shadow-lg hover:scale-[1.01] transition text-sm">
+                            <i class="fa-solid fa-right-to-bracket mr-1.5"></i> Portal එකට පිවිසෙන්න
+                        </button>
+                    </form>
+
+                    <!-- Sign Up Form -->
+                    <form id="portalSignupForm" onsubmit="handlePortalSignup(event)" class="hidden space-y-4 max-w-md mx-auto">
+                        <div>
+                            <label for="signupName" class="block text-sm font-medium text-slate-300 mb-1">සම්පූර්ණ නම *</label>
+                            <input type="text" id="signupName" required placeholder="උදා: කසුන් පෙරේරා"
+                                class="w-full px-4 py-3 rounded-xl bg-chemDark border border-slate-700 text-white focus:outline-none focus:border-chemAccent text-sm">
+                        </div>
+                        <div>
+                            <label for="signupBatch" class="block text-sm font-medium text-slate-300 mb-1">පන්තිය (Batch) *</label>
+                            <select id="signupBatch" required
+                                class="w-full px-4 py-3 rounded-xl bg-chemDark border border-slate-700 text-white focus:outline-none focus:border-chemAccent text-sm">
+                                <option value="2026 A/L Theory">2026 A/L Theory</option>
+                                <option value="2026 A/L Revision & Paper">2026 A/L Revision & Paper</option>
+                                <option value="2027 A/L Theory">2027 A/L Theory</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="signupEmail" class="block text-sm font-medium text-slate-300 mb-1">Email ලිපිනය *</label>
+                            <input type="email" id="signupEmail" required placeholder="student@gmail.com"
+                                class="w-full px-4 py-3 rounded-xl bg-chemDark border border-slate-700 text-white focus:outline-none focus:border-chemAccent text-sm en-font">
+                        </div>
+                        <div>
+                            <label for="signupPassword" class="block text-sm font-medium text-slate-300 mb-1">Password (අවම අකුරු 6ක්) *</label>
+                            <input type="password" id="signupPassword" minlength="6" required placeholder="••••••••"
+                                class="w-full px-4 py-3 rounded-xl bg-chemDark border border-slate-700 text-white focus:outline-none focus:border-chemAccent text-sm en-font">
+                        </div>
+                        <button type="submit" id="signupSubmitBtn"
+                            class="w-full py-3.5 bg-gradient-to-r from-chemAccent to-chemBlue text-chemDark font-bold rounded-xl shadow-lg hover:scale-[1.01] transition text-sm">
+                            <i class="fa-solid fa-user-plus mr-1.5"></i> ගිණුම සාදා පිවිසෙන්න
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Logged In Dashboard View -->
+                <div id="portal-dashboard-view" class="hidden space-y-6">
+                    <!-- Student Info & Status Header -->
+                    <div class="bg-chemDark/70 border border-slate-700 rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div>
+                            <p class="text-xs text-slate-400">ආයුබෝවන්,</p>
+                            <h3 id="dash-student-name" class="text-lg font-bold text-white"></h3>
+                            <p id="dash-student-meta" class="text-xs text-chemAccent en-font mt-0.5"></p>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span id="dash-status-badge" class="px-3 py-1 rounded-full text-xs font-bold uppercase en-font"></span>
+                            <button type="button" onclick="refreshPortalDashboard()" title="Refresh Status"
+                                class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold transition">
+                                <i class="fa-solid fa-rotate-right mr-1"></i> Refresh
+                            </button>
+                            <button type="button" onclick="logoutPortal()"
+                                class="px-3 py-1.5 rounded-lg bg-red-500/20 hover:bg-red-500/30 text-red-300 text-xs font-semibold transition">
+                                Logout
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Bank Slip Reference Submit Box -->
+                    <div class="bg-chemDark/60 border border-slate-700/80 rounded-2xl p-5 space-y-4">
+                        <div class="flex items-start justify-between gap-3">
+                            <div>
+                                <h4 class="font-bold text-white text-base"><i class="fa-solid fa-receipt text-chemAccent mr-1.5"></i> Bank Slip Reference ඇතුළත් කරන්න</h4>
+                                <p class="text-xs text-slate-400 mt-1">
+                                    බැංකු තැන්පතු කළ පසු Receipt/Reference අංකය මෙහි සටහන් කර WhatsApp හරහා Slip Photo එක සර්ට යවන්න.
+                                </p>
+                            </div>
+                        </div>
+                        <form onsubmit="handleSlipSubmit(event)" class="flex flex-col sm:flex-row gap-3">
+                            <input type="text" id="slipReferenceInput" required placeholder="උදා: BOC Ref #458921 - 2026 Dec Fee"
+                                class="flex-1 px-4 py-2.5 rounded-xl bg-chemDark border border-slate-700 text-white focus:outline-none focus:border-chemAccent text-sm">
+                            <button type="submit" id="slipSubmitBtn"
+                                class="px-6 py-2.5 rounded-xl bg-chemAccent text-chemDark font-bold text-sm hover:opacity-90 transition shrink-0">
+                                Submit Reference
+                            </button>
+                        </form>
+                        <p id="slip-status-msg" class="text-xs text-slate-300"></p>
+                    </div>
+
+                    <!-- Protected Paid Lessons Container -->
+                    <div id="paid-lessons-box" class="bg-chemDark/60 border border-slate-700/80 rounded-2xl p-5">
+                        <h4 class="font-bold text-white text-base mb-3"><i class="fa-solid fa-lock-open text-chemAccent mr-1.5"></i> Paid Recordings & Special Tutes</h4>
+                        <div id="paid-lessons-content" class="text-sm text-slate-300"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Student Registration Section (Direct WhatsApp Integration) -->
     <section id="register" class="relative z-10 py-16 px-4 bg-chemDark/50">
         <div class="max-w-3xl mx-auto" data-aos="fade-up" data-aos-duration="800">
@@ -598,10 +696,50 @@
                 </p>
                 <p class="text-xs text-slate-400 en-font">
                     Built by <a href="https://siravis-web-studio.vercel.app" target="_blank" rel="noopener noreferrer" class="text-chemAccent font-semibold hover:underline transition">Siravis Web Studio</a>
+                    <span class="mx-1.5 text-slate-600">•</span>
+                    <button type="button" onclick="openAdminModal()" class="text-slate-500 hover:text-chemAccent transition">Admin</button>
                 </p>
             </div>
         </div>
     </footer>
+
+    <!-- Admin Slip Approval Modal -->
+    <div id="admin-approve-modal" class="fixed inset-0 z-[60] hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4" onclick="closeAdminModal()">
+        <div class="w-full max-w-md glass-card rounded-2xl p-6 border border-chemAccent/40 shadow-2xl" onclick="event.stopPropagation()">
+            <div class="flex items-center justify-between mb-4">
+                <h3 class="font-bold text-white text-lg"><i class="fa-solid fa-user-check text-chemAccent mr-1.5"></i> Admin Slip Approval</h3>
+                <button type="button" onclick="closeAdminModal()" class="text-slate-400 hover:text-white text-lg">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <form onsubmit="handleAdminApprove(event)" class="space-y-4">
+                <div>
+                    <label for="adminSecretInput" class="block text-xs font-medium text-slate-300 mb-1">Admin Secret Key *</label>
+                    <input type="password" id="adminSecretInput" required placeholder="ADMIN_SECRET_KEY"
+                        class="w-full px-3.5 py-2.5 rounded-xl bg-chemDark border border-slate-700 text-white text-sm en-font focus:outline-none focus:border-chemAccent">
+                </div>
+                <div>
+                    <label for="adminStudentEmail" class="block text-xs font-medium text-slate-300 mb-1">Student Email *</label>
+                    <input type="email" id="adminStudentEmail" required placeholder="student@gmail.com"
+                        class="w-full px-3.5 py-2.5 rounded-xl bg-chemDark border border-slate-700 text-white text-sm en-font focus:outline-none focus:border-chemAccent">
+                </div>
+                <div>
+                    <label for="adminStatusSelect" class="block text-xs font-medium text-slate-300 mb-1">Status *</label>
+                    <select id="adminStatusSelect"
+                        class="w-full px-3.5 py-2.5 rounded-xl bg-chemDark border border-slate-700 text-white text-sm en-font focus:outline-none focus:border-chemAccent">
+                        <option value="approved">approved (Unlock Access)</option>
+                        <option value="pending">pending</option>
+                        <option value="rejected">rejected</option>
+                    </select>
+                </div>
+                <button type="submit" id="adminApproveBtn"
+                    class="w-full py-3 rounded-xl bg-chemAccent text-chemDark font-bold text-sm hover:opacity-90 transition">
+                    Update Student Status
+                </button>
+                <p id="admin-approve-msg" class="text-xs text-center text-slate-300"></p>
+            </form>
+        </div>
+    </div>
 
     <!-- Floating WhatsApp Button -->
     <a href="https://wa.me/94700000000?text=Hello%20Sir,%20I%20would%20like%20to%20get%20details%20about%20A/L%20Chemistry%20Online%20Classes." 
@@ -616,71 +754,28 @@
     <!-- JavaScript for Interactivity & Animations -->
     <script>
         // ==========================================
-        // 🔥 TOP LATEST UPDATE VIDEO (සර්ගේ අලුත්ම update එක)
-        // අලුත් වීඩියෝවක් ආවම පහත title සහ videoId එක මාරු කරන්න
-        // ==========================================
-        const latestUpdate = {
-            title: "විශේෂ පණිවිඩයක් 2027ට...",
-            videoId: "UWpANzE9qN4"
-        };
-
-        function openLatestUpdateModal() {
-            const modal = document.getElementById('update-video-modal');
-            const container = document.getElementById('modal-video-container');
-            const titleEl = document.getElementById('modal-video-title');
-            if (!modal || !container) return;
-
-            titleEl.textContent = latestUpdate.title;
-            container.innerHTML = `
-                <iframe class="w-full h-full"
-                    src="https://www.youtube.com/embed/${latestUpdate.videoId}?autoplay=1&rel=0"
-                    title="${latestUpdate.title}"
-                    frameborder="0"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    allowfullscreen>
-                </iframe>
-            `;
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-        }
-
-        function closeLatestUpdateModal() {
-            const modal = document.getElementById('update-video-modal');
-            const container = document.getElementById('modal-video-container');
-            if (!modal || !container) return;
-
-            container.innerHTML = '';
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-        }
-
-        // ==========================================
-        // 🎬 FREE YOUTUBE LESSONS
+        // 🎬 FREE YOUTUBE LESSONS CONFIGURATION
+        // සර්ගේ YouTube වීඩියෝ ලින්ක් එකේ v= එකට පස්සේ තියෙන ID එක පහත videoId වලට දාන්න.
+        // උදා: https://www.youtube.com/watch?v=dQw4w9WgXcQ නම් videoId: "dQw4w9WgXcQ"
         // ==========================================
         const freeLessons = [
             {
-                title: "A/L Chemistry - ද්විතීයික අන්තර්ක්‍රියා (Secondary Interactions) | Short Note",
-                tag: "SHORT NOTE • FREE LESSON",
-                duration: "YouTube",
-                videoId: "KKCHXLLzCVo"
+                title: "පරමාණුක ව්‍යුහය (Atomic Structure) - සම්පූර්ණ සිද්ධාන්ත",
+                tag: "UNIT 01 • THEORY",
+                duration: "Full Lesson",
+                videoId: "" // සර්ගේ YouTube Video ID එක මෙතනට දාන්න (හිස්ව තිබුණොත් Channel එකට යොමු වේ)
             },
             {
-                title: "A/L Chemistry - II කාණ්ඩයේ තාප ස්ථායිතාවය (Thermal Stability of Group 2 Compounds)",
-                tag: "INORGANIC • FREE LESSON",
-                duration: "YouTube",
-                videoId: "9RKCv3GEEGI"
+                title: "රසායනික ගණනය (Calculations) - විභාග ගැටලු විසඳීම",
+                tag: "UNIT 03 • CALCULATIONS",
+                duration: "Past Papers",
+                videoId: "" // සර්ගේ YouTube Video ID එක මෙතනට දාන්න
             },
             {
-                title: "A/L Chemistry - Structure and Bonding Short Note (ව්‍යුහය හා බන්ධන)",
-                tag: "UNIT 02 • SHORT NOTE",
-                duration: "YouTube",
-                videoId: "bVc_S1Yly3U"
-            },
-            {
-                title: "A/L Chemistry - Polarization and Polarizability Short Note",
-                tag: "UNIT 02 • SHORT NOTE",
-                duration: "YouTube",
-                videoId: "jiWqjFc3UEU"
+                title: "කාබනික රසායනය (Organic Chemistry) - පරිවර්තන රහස්",
+                tag: "ORGANIC • REVISION",
+                duration: "Special Class",
+                videoId: "" // සර්ගේ YouTube Video ID එක මෙතනට දාන්න
             }
         ];
 
@@ -689,19 +784,28 @@
             if (!grid) return;
 
             grid.innerHTML = freeLessons.map((lesson, idx) => {
-                const videoId = lesson.videoId.trim();
-                const thumbUrl = `https://img.youtube.com/vi/${videoId}/hqdefault.jpg`;
+                const hasVideo = lesson.videoId && lesson.videoId.trim() !== "";
+                const thumbUrl = hasVideo
+                    ? `https://img.youtube.com/vi/${lesson.videoId.trim()}/hqdefault.jpg`
+                    : "https://yt3.ggpht.com/N5ESGPwODI0Z8EnT47uSxNyaMG3OTweDsnPrUa27Ug3sFphPE_Zncdyt6KdH3mRsMTnl800RqQ=s176-c-k-c0x00ffffff-no-rj-mo";
 
                 return `
                 <div class="glass-card hover-card rounded-2xl overflow-hidden flex flex-col justify-between group" data-aos="fade-up" data-aos-delay="${(idx + 1) * 100}">
                     <div>
                         <div class="relative aspect-video bg-chemDark overflow-hidden" id="video-box-${idx}">
-                            <img src="${thumbUrl}" alt="${lesson.title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <img src="${thumbUrl}" alt="${lesson.title}" class="w-full h-full ${hasVideo ? 'object-cover' : 'object-contain p-6 opacity-80'} transition-transform duration-500 group-hover:scale-105">
                             <div class="absolute inset-0 bg-gradient-to-t from-chemDark/90 via-chemDark/30 to-transparent flex items-center justify-center">
-                                <button type="button" onclick="playLessonVideo(${idx}, '${videoId}')" aria-label="Play Video"
+                                ${hasVideo ? `
+                                <button type="button" onclick="playLessonVideo(${idx}, '${lesson.videoId.trim()}')" aria-label="Play Video"
                                     class="w-14 h-14 rounded-full bg-red-600 hover:bg-red-500 text-white flex items-center justify-center text-xl shadow-xl shadow-red-600/40 transition transform group-hover:scale-110">
                                     <i class="fa-solid fa-play ml-1"></i>
                                 </button>
+                                ` : `
+                                <a href="https://www.youtube.com/@Nayantha_dissanayaka" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube"
+                                    class="w-14 h-14 rounded-full bg-red-600 hover:bg-red-500 text-white flex items-center justify-center text-xl shadow-xl shadow-red-600/40 transition transform group-hover:scale-110">
+                                    <i class="fa-brands fa-youtube"></i>
+                                </a>
+                                `}
                             </div>
                             <span class="absolute top-3 left-3 bg-chemDark/85 backdrop-blur-md border border-chemAccent/30 text-chemAccent text-[11px] font-bold px-2.5 py-1 rounded-full en-font">
                                 ${lesson.tag}
@@ -717,10 +821,17 @@
                         </div>
                     </div>
                     <div class="px-5 pb-5">
-                        <button type="button" onclick="playLessonVideo(${idx}, '${videoId}')"
+                        ${hasVideo ? `
+                        <button type="button" onclick="playLessonVideo(${idx}, '${lesson.videoId.trim()}')"
                             class="w-full py-2.5 rounded-xl bg-slate-800 hover:bg-red-600 text-white text-sm font-semibold transition flex items-center justify-center gap-2">
                             <i class="fa-solid fa-circle-play"></i> <span>පාඩම නරඹන්න</span>
                         </button>
+                        ` : `
+                        <a href="https://www.youtube.com/@Nayantha_dissanayaka" target="_blank" rel="noopener noreferrer"
+                            class="w-full py-2.5 rounded-xl bg-slate-800 hover:bg-red-600 text-white text-sm font-semibold transition flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-youtube"></i> <span>YouTube හි නරඹන්න</span>
+                        </a>
+                        `}
                     </div>
                 </div>
                 `;
@@ -742,6 +853,322 @@
         }
 
         renderYouTubeLessons();
+
+        // ==========================================
+        // 🔐 STUDENT PORTAL & ADMIN APPROVAL (Vercel + Neon Backend)
+        // ==========================================
+        const PORTAL_TOKEN_KEY = 'nd_chem_portal_token';
+        const PORTAL_STUDENT_KEY = 'nd_chem_portal_student';
+
+        function switchPortalTab(tab) {
+            const loginForm = document.getElementById('portalLoginForm');
+            const signupForm = document.getElementById('portalSignupForm');
+            const loginBtn = document.getElementById('tab-login-btn');
+            const signupBtn = document.getElementById('tab-signup-btn');
+            const msgBox = document.getElementById('portal-auth-msg');
+            if (msgBox) msgBox.classList.add('hidden');
+
+            if (tab === 'signup') {
+                loginForm.classList.add('hidden');
+                signupForm.classList.remove('hidden');
+                signupBtn.className = 'px-6 py-2 rounded-full text-sm font-bold bg-chemAccent text-chemDark transition';
+                loginBtn.className = 'px-6 py-2 rounded-full text-sm font-semibold glass-card text-slate-300 hover:text-white transition';
+            } else {
+                signupForm.classList.add('hidden');
+                loginForm.classList.remove('hidden');
+                loginBtn.className = 'px-6 py-2 rounded-full text-sm font-bold bg-chemAccent text-chemDark transition';
+                signupBtn.className = 'px-6 py-2 rounded-full text-sm font-semibold glass-card text-slate-300 hover:text-white transition';
+            }
+        }
+
+        function showPortalAuthMsg(text, isError = true) {
+            const msgBox = document.getElementById('portal-auth-msg');
+            if (!msgBox) return;
+            msgBox.textContent = text;
+            msgBox.className = `mb-4 p-3 rounded-xl text-sm text-center ${
+                isError ? 'bg-red-500/20 border border-red-500/40 text-red-200' : 'bg-emerald-500/20 border border-emerald-500/40 text-emerald-200'
+            }`;
+            msgBox.classList.remove('hidden');
+        }
+
+        async function handlePortalSignup(e) {
+            e.preventDefault();
+            const btn = document.getElementById('signupSubmitBtn');
+            btn.disabled = true;
+            btn.textContent = 'Creating account...';
+
+            try {
+                const res = await fetch('/api/register', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        fullName: document.getElementById('signupName').value,
+                        batch: document.getElementById('signupBatch').value,
+                        email: document.getElementById('signupEmail').value,
+                        password: document.getElementById('signupPassword').value
+                    })
+                });
+                const data = await res.json();
+                if (!res.ok) {
+                    showPortalAuthMsg(data.error || 'Registration failed');
+                } else {
+                    localStorage.setItem(PORTAL_TOKEN_KEY, data.token);
+                    localStorage.setItem(PORTAL_STUDENT_KEY, JSON.stringify(data.student));
+                    renderPortalState();
+                }
+            } catch {
+                showPortalAuthMsg('Network error. Please try again.');
+            } finally {
+                btn.disabled = false;
+                btn.innerHTML = '<i class="fa-solid fa-user-plus mr-1.5"></i> ගිණුම සාදා පිවිසෙන්න';
+            }
+        }
+
+        async function handlePortalLogin(e) {
+            e.preventDefault();
+            const btn = document.getElementById('loginSubmitBtn');
+            btn.disabled = true;
+            btn.textContent = 'Logging in...';
+
+            try {
+                const res = await fetch('/api/login', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        email: document.getElementById('loginEmail').value,
+                        password: document.getElementById('loginPassword').value
+                    })
+                });
+                const data = await res.json();
+                if (!res.ok) {
+                    showPortalAuthMsg(data.error || 'Invalid login details');
+                } else {
+                    localStorage.setItem(PORTAL_TOKEN_KEY, data.token);
+                    localStorage.setItem(PORTAL_STUDENT_KEY, JSON.stringify(data.student));
+                    renderPortalState();
+                }
+            } catch {
+                showPortalAuthMsg('Network error. Please try again.');
+            } finally {
+                btn.disabled = false;
+                btn.innerHTML = '<i class="fa-solid fa-right-to-bracket mr-1.5"></i> Portal එකට පිවිසෙන්න';
+            }
+        }
+
+        async function handleSlipSubmit(e) {
+            e.preventDefault();
+            const token = localStorage.getItem(PORTAL_TOKEN_KEY);
+            if (!token) return;
+
+            const btn = document.getElementById('slipSubmitBtn');
+            const statusEl = document.getElementById('slip-status-msg');
+            btn.disabled = true;
+            btn.textContent = 'Saving...';
+
+            try {
+                const res = await fetch('/api/submit-slip', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Authorization': `Bearer ${token}`
+                    },
+                    body: JSON.stringify({
+                        slipReference: document.getElementById('slipReferenceInput').value
+                    })
+                });
+                const data = await res.json();
+                if (!res.ok) {
+                    statusEl.textContent = data.error || 'Failed to save reference';
+                    statusEl.className = 'text-xs text-red-400';
+                } else {
+                    localStorage.setItem(PORTAL_STUDENT_KEY, JSON.stringify(data.student));
+                    statusEl.textContent = 'Slip reference සුරකින ලදී. Admin approve කළ පසු පාඩම් unlock වනු ඇත.';
+                    statusEl.className = 'text-xs text-chemAccent';
+                    renderPortalState();
+                }
+            } catch {
+                statusEl.textContent = 'Network error. Please try again.';
+                statusEl.className = 'text-xs text-red-400';
+            } finally {
+                btn.disabled = false;
+                btn.textContent = 'Submit Reference';
+            }
+        }
+
+        async function refreshPortalDashboard() {
+            const token = localStorage.getItem(PORTAL_TOKEN_KEY);
+            const contentEl = document.getElementById('paid-lessons-content');
+            if (!token || !contentEl) return;
+
+            contentEl.innerHTML = '<span class="text-slate-400">Checking payment status...</span>';
+
+            try {
+                const res = await fetch('/api/paid-lessons', {
+                    headers: { 'Authorization': `Bearer ${token}` }
+                });
+                const data = await res.json();
+
+                if (res.status === 401) {
+                    logoutPortal();
+                    return;
+                }
+
+                if (data.student) {
+                    const saved = JSON.parse(localStorage.getItem(PORTAL_STUDENT_KEY) || '{}');
+                    const merged = { ...saved, ...data.student };
+                    localStorage.setItem(PORTAL_STUDENT_KEY, JSON.stringify(merged));
+                    updatePortalHeader(merged);
+                }
+
+                if (!res.ok) {
+                    contentEl.innerHTML = `
+                        <div class="p-4 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-200 text-xs sm:text-sm">
+                            <i class="fa-solid fa-clock mr-1.5"></i>
+                            ඔබගේ ගිණුම තවම <strong>Approved</strong> වී නොමැත. Bank slip reference එක ඇතුළත් කර WhatsApp මගින් slip එක සර්ට යවා Approve වූ පසු <strong>Refresh</strong> ක්ලික් කරන්න.
+                        </div>
+                    `;
+                    return;
+                }
+
+                contentEl.innerHTML = '';
+                const list = document.createElement('div');
+                list.className = 'grid grid-cols-1 sm:grid-cols-2 gap-4';
+
+                (data.lessons || []).forEach((item) => {
+                    const card = document.createElement('div');
+                    card.className = 'p-4 rounded-xl bg-slate-800/80 border border-chemAccent/30 flex flex-col justify-between gap-3';
+
+                    const top = document.createElement('div');
+                    const badge = document.createElement('span');
+                    badge.className = 'text-[11px] font-bold text-chemAccent uppercase en-font';
+                    badge.textContent = item.type;
+
+                    const title = document.createElement('h5');
+                    title.className = 'font-bold text-white text-sm mt-1';
+                    title.textContent = item.title;
+
+                    top.appendChild(badge);
+                    top.appendChild(title);
+
+                    const link = document.createElement('a');
+                    link.href = item.url;
+                    link.target = '_blank';
+                    link.rel = 'noopener noreferrer';
+                    link.className = 'inline-flex items-center justify-center gap-2 py-2 px-4 rounded-lg bg-chemAccent text-chemDark font-bold text-xs hover:opacity-90 transition';
+                    link.innerHTML = '<i class="fa-solid fa-arrow-up-right-from-square"></i> <span>Open Lesson</span>';
+
+                    card.appendChild(top);
+                    card.appendChild(link);
+                    list.appendChild(card);
+                });
+
+                contentEl.appendChild(list);
+            } catch {
+                contentEl.textContent = 'Unable to load status. Please try again.';
+            }
+        }
+
+        function updatePortalHeader(student) {
+            const nameEl = document.getElementById('dash-student-name');
+            const metaEl = document.getElementById('dash-student-meta');
+            const badgeEl = document.getElementById('dash-status-badge');
+            const slipInput = document.getElementById('slipReferenceInput');
+            if (!nameEl || !metaEl || !badgeEl) return;
+
+            nameEl.textContent = student.full_name || 'Student';
+            metaEl.textContent = `${student.email || ''} • ${student.batch || ''}`;
+            if (student.slip_reference && slipInput && !slipInput.value) {
+                slipInput.value = student.slip_reference;
+            }
+
+            const status = student.payment_status || 'pending';
+            badgeEl.textContent = status;
+            if (status === 'approved') {
+                badgeEl.className = 'px-3 py-1 rounded-full text-xs font-bold uppercase en-font bg-emerald-500/20 text-emerald-300 border border-emerald-500/40';
+            } else if (status === 'rejected') {
+                badgeEl.className = 'px-3 py-1 rounded-full text-xs font-bold uppercase en-font bg-red-500/20 text-red-300 border border-red-500/40';
+            } else {
+                badgeEl.className = 'px-3 py-1 rounded-full text-xs font-bold uppercase en-font bg-amber-500/20 text-amber-300 border border-amber-500/40';
+            }
+        }
+
+        function renderPortalState() {
+            const token = localStorage.getItem(PORTAL_TOKEN_KEY);
+            const authView = document.getElementById('portal-auth-view');
+            const dashView = document.getElementById('portal-dashboard-view');
+            if (!authView || !dashView) return;
+
+            if (!token) {
+                authView.classList.remove('hidden');
+                dashView.classList.add('hidden');
+                return;
+            }
+
+            authView.classList.add('hidden');
+            dashView.classList.remove('hidden');
+
+            const student = JSON.parse(localStorage.getItem(PORTAL_STUDENT_KEY) || '{}');
+            updatePortalHeader(student);
+            refreshPortalDashboard();
+        }
+
+        function logoutPortal() {
+            localStorage.removeItem(PORTAL_TOKEN_KEY);
+            localStorage.removeItem(PORTAL_STUDENT_KEY);
+            renderPortalState();
+        }
+
+        function openAdminModal() {
+            const modal = document.getElementById('admin-approve-modal');
+            if (!modal) return;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeAdminModal() {
+            const modal = document.getElementById('admin-approve-modal');
+            if (!modal) return;
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        async function handleAdminApprove(e) {
+            e.preventDefault();
+            const btn = document.getElementById('adminApproveBtn');
+            const msg = document.getElementById('admin-approve-msg');
+            btn.disabled = true;
+            btn.textContent = 'Updating...';
+
+            try {
+                const res = await fetch('/api/approve-slip', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'x-admin-key': document.getElementById('adminSecretInput').value
+                    },
+                    body: JSON.stringify({
+                        email: document.getElementById('adminStudentEmail').value,
+                        status: document.getElementById('adminStatusSelect').value
+                    })
+                });
+                const data = await res.json();
+                if (!res.ok) {
+                    msg.textContent = data.error || 'Failed to update';
+                    msg.className = 'text-xs text-center text-red-400';
+                } else {
+                    msg.textContent = `Updated: ${data.student.full_name} (${data.student.payment_status})`;
+                    msg.className = 'text-xs text-center text-emerald-400';
+                }
+            } catch {
+                msg.textContent = 'Network error';
+                msg.className = 'text-xs text-center text-red-400';
+            } finally {
+                btn.disabled = false;
+                btn.textContent = 'Update Student Status';
+            }
+        }
+
+        renderPortalState();
 
         // Initialize AOS Animations (continuous replay on scroll up/down)
         AOS.init({
